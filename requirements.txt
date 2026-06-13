@@ -1,0 +1,2 @@
+flask
+gunicorn # WSGI server for running the Flask app in production
